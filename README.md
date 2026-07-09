@@ -7,3 +7,5 @@ TECH Stack:
 React.js + TailwindCSS
 Notable libraries:
     - react simple typewriter
+
+Available live on: https://personal-site-mission.vercel.app
