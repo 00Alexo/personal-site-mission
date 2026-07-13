@@ -4,8 +4,9 @@ import Home from './pages/Home';
 import NavBar from './components/NavBar';
 import AnimatedBg from './components/AnimatedBg';
 import Projects from './pages/Projects';
-import AboutMe from './pages/AboutMe';
+import AboutMe from './pages/AboutMe'; 
 
+//
 function AppContent() {
   const location = useLocation();
   return (
