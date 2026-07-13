@@ -1,5 +1,4 @@
 import { Typewriter } from "react-simple-typewriter";
-import AnimatedBg from "../components/AnimatedBg";
 
 const Home = () => {
     return (
