@@ -1,5 +1,4 @@
 import { useEffect, useRef } from "react";
-import { Typewriter } from 'react-simple-typewriter'
 
 const SHAPE_TYPES = ["square", "circle", "triangle", "rectangle"];
 
