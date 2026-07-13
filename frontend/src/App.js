@@ -4,6 +4,7 @@ import Home from './pages/Home';
 import NavBar from './components/NavBar';
 import AnimatedBg from './components/AnimatedBg';
 import Projects from './pages/Projects';
+import AboutMe from './pages/AboutMe';
 
 function AppContent() {
   const location = useLocation();
@@ -16,6 +17,7 @@ function AppContent() {
             <Route path="/" element={<Home />} />
             <Route path="*" element={<NotFound />} />
             <Route path="/projects" element={<Projects />} />
+            <Route path="/about" element={<AboutMe />} />
           </Routes>
       </div>
     </div>
