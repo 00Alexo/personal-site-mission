@@ -2,16 +2,22 @@ import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
 import NotFound from './pages/NotFound';
 import Home from './pages/Home';
 import NavBar from './components/NavBar';
+import AnimatedBg from './components/AnimatedBg';
+import Projects from './pages/Projects';
 
 function AppContent() {
   const location = useLocation();
   return (
     <div className="App min-h-screen">
-      <NavBar active={location.pathname} />
-      <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="*" element={<NotFound />} />
-      </Routes>
+      <div className="relative">
+        <AnimatedBg/>
+        <NavBar active={location.pathname} />
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="*" element={<NotFound />} />
+            <Route path="/projects" element={<Projects />} />
+          </Routes>
+      </div>
     </div>
   );
 }

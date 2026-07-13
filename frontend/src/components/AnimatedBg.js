@@ -136,7 +136,7 @@ export default function AnimatedBg() {
   }, []);
 
   return (
-    <div className="relative w-full h-screen overflow-hidden bg-[#1a1a2e] font-sans">
+    <div className="fixed inset-0 w-full h-screen overflow-hidden bg-[#1a1a2e] font-sans -z-10">
       <style>{`
         @keyframes rotate {
           0% { transform: rotate(0deg); }
@@ -177,16 +177,6 @@ export default function AnimatedBg() {
             "radial-gradient(circle at center, transparent 0%, #1a1a2e 80%)",
         }}
       />
-
-      <div className="relative flex justify-center items-center h-screen z-10 text-white font-semibold text-4xl">
-        <Typewriter
-          words={['Alex', 'Your favorite developer', 'Nothing special on here for now']}
-          loop={false}
-          cursor
-          cursorStyle="_"
-          typeSpeed={100}
-        />
-      </div>
     </div>
   );
 }
